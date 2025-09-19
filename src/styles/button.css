@@ -1,0 +1,27 @@
+#button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#button:disabled{
+    background-color: grey;
+    cursor:default;
+}
+
+.sign-up-button,
+.confirm-button,
+.login-button{
+    background-color: rgb(39, 138, 115);
+    color: white;
+    border: none;
+    padding: 15px!important;
+}
+
+.confirm-button{
+    margin-top: 20px;
+    width: 600px!important;
+}
+

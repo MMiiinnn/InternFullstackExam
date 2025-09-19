@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+
+  color: #333;
+}
+
+html{
+  background-image: linear-gradient(to bottom, black 0%, rgb(2, 101, 110) 100%);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  height: 100vh;
+}
+
+.footer{
+  color: white;
+  font-weight: 300;
+}
+
+#modal-root{
+  display: flex;
+  justify-content: center;
+}

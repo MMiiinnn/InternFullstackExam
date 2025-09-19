@@ -1,0 +1,35 @@
+
+
+
+#signup-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    height: 100vh;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    color: white;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.header img{
+   border-radius: 50%;
+    
+}
+
+#login-page form{
+    margin-bottom: 20px;
+}
+
+.message{
+    color: red;
+}

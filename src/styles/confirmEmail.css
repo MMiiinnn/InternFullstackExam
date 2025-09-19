@@ -1,0 +1,25 @@
+#confirm-email-dialog{
+    background-color: rgb(2, 101, 110);
+    background-image: linear-gradient(to bottom, black 0%, rgb(2, 101, 110) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    border-radius: 10px;
+    width: 1000px;
+    height: 900px;
+    text-align: center;
+}
+
+#confirm-email-dialog ul li{
+    margin: 10px 0;
+    text-decoration-style: none!important;
+}
